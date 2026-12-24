@@ -51,6 +51,7 @@ An open-source Python linter for exception handling.
 Notes on building software, Python, and the products I create. More on [Gui Commits](https://guicommits.com).
 
 <!-- PERSONAL_BLOG:START -->
+- [Feel Human Again](https://guicommits.com/feel-human-again/)
 - [Dayvid: turn any song into a publish-ready video with AI](https://guicommits.com/two-apps-one-itch-what-i-built-instead-of-complaining/)
 - [Bíblia com Apócrifos: a study Bible with the apocrypha &lpar;in Portuguese&rpar;](https://guicommits.com/biblia-com-apocrifos-a-study-bible-with-the-apocrypha-in-portuguese/)
 - [Python ChatGPT API and DeepSeek API: Straight‑to‑the‑Point Guide 🐍🤖](https://guicommits.com/python-chatgpt-api-deepseek-api-example/)
@@ -60,7 +61,6 @@ Notes on building software, Python, and the products I create. More on [Gui Comm
 - [Effective Python Async like a PRO 🐍🔀](https://guicommits.com/effective-python-async-like-a-pro/)
 - [Pyrun: Execute Python inside your Twitter, Facebook, Linkedin](https://guicommits.com/pyrun-run-python-from-tweets/)
 - [Python Match Case is more powerful than you think 🐍🕹️](https://guicommits.com/python-match-case-examples/)
-- [Organize Python code like a PRO 🐍📦](https://guicommits.com/organize-python-code-like-a-pro/)
 <!-- PERSONAL_BLOG:END -->
 
 <details>
